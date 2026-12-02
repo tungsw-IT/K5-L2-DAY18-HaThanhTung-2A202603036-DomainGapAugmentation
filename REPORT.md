@@ -1,7 +1,7 @@
 # Báo cáo Day 18
 Mã số:2A202603036
 
-Link fork GitHub:https://github.com/tungsw-IT/K5-L2-DAY18--HaThanhTung-2A202603036-DomainGapAugmentation
+Link fork GitHub:https://github.com/tungsw-IT/K5-L2-DAY18-HaThanhTung-2A202603036-DomainGapAugmentation
 
 Nơi train và thiết bị (CPU/GPU): Kaggle, GPU NVIDIA Tesla T4.
 
