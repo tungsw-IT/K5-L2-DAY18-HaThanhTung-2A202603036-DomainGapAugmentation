@@ -1,0 +1,81 @@
+{
+  "name": "thu5",
+  "seed": 0,
+  "config": {
+    "note": "Tăng số lần lặp ảnh thật từ 1 lên 3 trên thu4 để kiểm tra phát hiện người.",
+    "real": 3,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 90,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 70,
+  "labels": "02df12139d25",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 8,
+        "fp": 12,
+        "ap50": 27.9,
+        "recall": 33.3,
+        "precision": 40.0
+      },
+      "car": {
+        "support": 110,
+        "tp": 68,
+        "fp": 21,
+        "ap50": 67.9,
+        "recall": 61.8,
+        "precision": 76.4
+      },
+      "all": {
+        "support": 134,
+        "tp": 76,
+        "fp": 33,
+        "ap50": 47.9,
+        "recall": 56.7,
+        "precision": 69.7
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 0,
+        "ap50": 96.2,
+        "recall": 96.2,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 98.1,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

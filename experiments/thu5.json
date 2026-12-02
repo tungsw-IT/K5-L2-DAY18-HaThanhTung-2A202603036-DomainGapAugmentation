@@ -1,0 +1,15 @@
+{
+  "real": 3,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Tăng số lần lặp ảnh thật từ 1 lên 3 trên thu4 để kiểm tra phát hiện người."
+}
